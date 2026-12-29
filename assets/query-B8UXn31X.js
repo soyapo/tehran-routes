@@ -1,1 +1,0 @@
-export{t as queryArrowSQL}from"./query-C3TdmPQl.js";

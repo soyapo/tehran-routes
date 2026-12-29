@@ -1,0 +1,1 @@
+function e(e){return!!(e&&Number.isInteger(e.numRows)&&Array.isArray(e.schema?.fields)&&typeof e.get==`function`&&typeof e.getChild==`function`)}function t(t){return t?.shape===`arrow-table`&&e(t.data)?t.data:t}export{e as n,t};

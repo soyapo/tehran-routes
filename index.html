@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>مسیریاب تهران</title>
+  <script type="module" crossorigin src="./assets/index-BAFkOHdC.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-BLXQ4ufn.js">
+  <link rel="modulepreload" crossorigin href="./assets/log-C8vikIAm.js">
+  <link rel="modulepreload" crossorigin href="./assets/spatial-reference-3xej312V.js">
+  <link rel="modulepreload" crossorigin href="./assets/common-BNBWKv23.js">
+  <link rel="modulepreload" crossorigin href="./assets/create-mesh-DjQ398yN.js">
+  <link rel="modulepreload" crossorigin href="./assets/vertex-format-decoder-CqrOhy2T.js">
+  <link rel="modulepreload" crossorigin href="./assets/buffer-BVVnHu89.js">
+  <link rel="modulepreload" crossorigin href="./assets/compute-pipeline-ZqmKWPH6.js">
+  <link rel="modulepreload" crossorigin href="./assets/render-pipeline-q3HtOuVd.js">
+  <link rel="modulepreload" crossorigin href="./assets/shader-block-layout-BLHXsK06.js">
+  <link rel="modulepreload" crossorigin href="./assets/gpu-vector-Di1V9XmQ.js">
+  <link rel="modulepreload" crossorigin href="./assets/expression-BNHbeV5k.js">
+  <link rel="modulepreload" crossorigin href="./assets/convert-colors-B3J3Tm4m.js">
+  <link rel="modulepreload" crossorigin href="./assets/wgsl-interface-scan-CmhrRHwZ.js">
+  <link rel="modulepreload" crossorigin href="./assets/webgpu-C_2-gjXL.js">
+  <link rel="modulepreload" crossorigin href="./assets/texture-Ba3NXnsC.js">
+  <link rel="modulepreload" crossorigin href="./assets/external-texture-7iFMy5E4.js">
+  <link rel="modulepreload" crossorigin href="./assets/buffer-layout-utils-DqaveEAh.js">
+  <link rel="modulepreload" crossorigin href="./assets/debug-hooks-BMX4ejBp.js">
+  <link rel="modulepreload" crossorigin href="./assets/typed-array-brand-BVHiqMDD.js">
+  <link rel="modulepreload" crossorigin href="./assets/authentication-Cq8TugPi.js">
+  <link rel="modulepreload" crossorigin href="./assets/preload-helper-DVGy2Y_0.js">
+  <link rel="modulepreload" crossorigin href="./assets/image-bundled-OwlKowSf.js">
+  <link rel="modulepreload" crossorigin href="./assets/deep-equal-B7rmLcjp.js">
+  <link rel="modulepreload" crossorigin href="./assets/loader-utils-DJbjLcvz.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-BA3dL5yI.css">
+</head>
+<body>
+  <div id="map"></div>
+  <div id="labels" aria-hidden="true"></div>
+
+  <aside id="panel">
+    <header><h1 data-t="title"></h1><p data-t="subtitle"></p></header>
+    <section class="ends">
+      <label><i class="dot a"></i><span data-t="from"></span><select id="from"></select></label>
+      <label><i class="dot b"></i><span data-t="to"></span><select id="to"></select></label>
+      <button id="swap" data-label="swap">⇅</button>
+    </section>
+    <section>
+      <div id="goals" class="segments" role="group"></div>
+      <div id="blend" hidden></div>
+      <div style="display: flex; align-items: center; gap: 8px; margin-top: 10px">
+        <small id="algorithm" data-t="algorithm"></small>
+        <div id="algorithms" class="segments" role="group" aria-labelledby="algorithm" style="flex: 1; grid-template-columns: repeat(3, auto); gap: 5px"></div>
+      </div>
+    </section>
+    <nav id="tabs" class="tabs"></nav>
+    <section id="content" aria-live="polite"></section>
+  </aside>
+
+  <div id="tools">
+    <button id="lang"></button>
+    <button id="tilt"></button>
+    <div id="turn" class="camera"><label><b aria-hidden="true">↔</b><span data-t="turn"></span><input id="bearing" type="range" min="-180" max="180" step="1" dir="ltr"></label><button id="north"><i>▲</i></button></div>
+    <label id="angle" class="camera"><b aria-hidden="true">↕</b><span data-t="angle"></span><input id="pitch" type="range" min="0" max="75" step="1"><output id="degrees"></output></label>
+    <button id="city" data-t="buildings" aria-pressed="true"></button>
+  </div>
+
+  <footer id="timeline">
+    <button id="play"></button>
+    <div class="when"><span data-t="clock"></span><strong id="clock"></strong></div>
+    <div class="day" dir="ltr">
+      <svg id="curve" viewBox="0 0 96 40" preserveAspectRatio="none" aria-hidden="true"></svg>
+      <input id="time" type="range" min="0" max="1435" step="5" data-label="clock">
+      <div id="hours"></div>
+    </div>
+    <label class="level"><span data-t="intensity"></span><b id="level"></b><input id="intensity" type="range" min="0" max="1.5" step="0.1"></label>
+    <div class="legend"><span data-t="closed"></span><i></i><span data-t="slow"></span><i class="bar" dir="ltr"></i><span data-t="smooth"></span></div>
+  </footer>
+
+  <div id="credit"><span data-t="source"></span> <span dir="ltr">© OpenStreetMap contributors (ODbL)</span></div>
+  <div id="popover" role="dialog" hidden></div>
+  <div id="toast" role="status"></div>
+  <div id="starting" role="status" hidden><p>در حال آماده‌سازی پایتون در مرورگر شما…<br>بار اول کمی طول می‌کشد.</p><p lang="en" dir="ltr">Starting Python in your browser…<br>The first visit takes a little longer.</p></div>
+</body>
+</html>

@@ -1,3 +1,0 @@
-(function(){let e;async function t(e){let{loadPyodide:t}=await import(
-/* @vite-ignore */
-`${e}pyodide.mjs`),[n,r]=await Promise.all([t({indexURL:e}),fetch(`${e}project.zip`).then(e=>{if(!e.ok)throw Error(`project.zip: ${e.status}`);return e.arrayBuffer()})]);return await n.loadPackage([`networkx`,`pydantic`]),n.unpackArchive(r,`zip`),n.runPython(`from api.service import ask; ask`)}onmessage=async({data:n})=>{if(n.folder)e=t(n.folder),e.catch(()=>{});else try{postMessage({id:n.id,answer:(await e)(n.name,n.body)})}catch(e){postMessage({id:n.id,error:String(e)})}}})();

@@ -1,4 +1,4 @@
-(function(){let e;async function t(e){let{VITE_PYTHON:t,VITE_DATA:n}={VITE_DATA:`data-b7e2441e`,VITE_PYTHON:`python-f6c83af6`},r=`${e}${t}/`,i=`${e}${n}/`,{loadPyodide:a}=await import(
+(function(){let e;async function t(e){let{VITE_PYTHON:t,VITE_DATA:n}={VITE_DATA:`data-62adaddd`,VITE_PYTHON:`python-f6c83af6`},r=`${e}${t}/`,i=`${e}${n}/`,{loadPyodide:a}=await import(
 /* @vite-ignore */
 `${r}pyodide.mjs`),[o,s]=await Promise.all([a({indexURL:r}),fetch(`${i}project.zip`).then(e=>{if(!e.ok)throw Error(`project.zip: ${e.status}`);return e.arrayBuffer()})]);return o.unpackArchive(s,`zip`),self.readMap=e=>{let t=new XMLHttpRequest;if(t.open(`GET`,i+e,!1),t.responseType=`arraybuffer`,t.send(),t.status!==200)throw Error(`${e}: ${t.status}`);return new Uint8Array(t.response)},o.runPython(`
 import js
